@@ -1,0 +1,7 @@
+escape-road-io/
+├─ package.json
+├─ server.js
+└─ public/
+   ├─ index.html
+   ├─ game.js
+   └─ style.css
